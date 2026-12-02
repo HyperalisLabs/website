@@ -5,11 +5,16 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="color-scheme" content="dark" />
   <meta name="theme-color" content="#040d12" />
-  <title>Hyperalis Labs | Applied AI for Earth Observation</title>
+  <title>Hyperalis Labs | HyperSR &amp; Earth Observation AI</title>
   <meta
     name="description"
-    content="Hyperalis Labs develops multimodal and generative AI systems for Earth observation, from aligned geospatial data to validated, reproducible workflows."
+    content="Meet HyperSR, Sentinel-2 super-resolution by Hyperalis Labs. Explore the live demo, view pricing, or talk to us about custom Earth observation AI."
   />
+  <link rel="canonical" href="https://hyperalis.com/" />
+  <meta property="og:title" content="Hyperalis Labs | HyperSR &amp; Earth Observation AI" />
+  <meta property="og:description" content="Meet HyperSR: Sentinel-2 super-resolution for your geospatial workflow. Explore real imagery and discover our custom AI services." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://hyperalis.com/" />
   <meta name="referrer" content="strict-origin-when-cross-origin" />
   <meta
     http-equiv="Content-Security-Policy"
@@ -20,18 +25,19 @@
   <link rel="stylesheet" href="./css/site.css" />
 </head>
 <body>
+  <a class="skip-link" href="#top">Skip to content</a>
   <header>
     <div class="nav">
       <a class="logo" href="#top" aria-label="Hyperalis Labs home">
         <div class="mark">
-          <img src="./images/hyperalis_logo.png" alt="Hyperalis Labs logo" />
+          <img src="./images/hyperalis_logo.png" alt="" width="40" height="40" />
         </div>
         <div class="logo-text">
           <div class="brand-title">Hyperalis Labs</div>
-          <small class="logo-tagline">Generative Earth Intelligence</small>
+          <small class="logo-tagline">Applied AI for Earth observation</small>
         </div>
       </a>
-      <button class="menu-toggle" type="button" aria-expanded="false" aria-label="Toggle navigation">
+      <button class="menu-toggle" type="button" aria-controls="main-navigation" aria-expanded="false" aria-label="Toggle navigation">
         <span class="sr-only">Toggle navigation</span>
         <span class="bars" aria-hidden="true">
           <span></span>
@@ -39,150 +45,110 @@
           <span></span>
         </span>
       </button>
-      <div class="nav-actions">
+      <div class="nav-actions" id="main-navigation">
         <nav aria-label="Main">
           <ul>
             <li><a href="./index.html#top" aria-current="page">Home</a></li>
+            <li><a href="./index.html#hypersr">HyperSR</a></li>
+            <li><a href="./index.html#workstreams">Services</a></li>
             <li><a href="./contact.html">Contact</a></li>
-            <li><a class="nav-mail" href="mailto:hello@hyperalis.com" aria-label="Send email to hello@hyperalis.com" title="Email"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3 6.75A1.75 1.75 0 0 1 4.75 5h14.5A1.75 1.75 0 0 1 21 6.75v10.5A1.75 1.75 0 0 1 19.25 19H4.75A1.75 1.75 0 0 1 3 17.25V6.75Zm1.6.18L12 12.1l7.4-5.17a.75.75 0 0 0-.4-.13H5a.75.75 0 0 0-.4.13Zm14.9 1.72-7.07 4.95a.75.75 0 0 1-.86 0L4.5 8.65v8.6a.25.25 0 0 0 .25.25h14.5a.25.25 0 0 0 .25-.25v-8.6Z" fill="currentColor"/></svg></a></li>
           </ul>
         </nav>
       </div>
     </div>
   </header>
 
-  <main id="top">
-    <section class="hero">
+  <main id="top" tabindex="-1">
+    <section id="hypersr" class="hero product-hero" aria-labelledby="product-title">
       <div>
-        <div class="pill">Applied AI for Earth observation</div>
-        <h1>We turn Earth observation research into working software.</h1>
-        <p class="lead">
-          Hyperalis Labs develops multimodal and generative geospatial systems, from aligned optical, radar, terrain, and map data to validated raster outputs. We turn research methods into reproducible pipelines ready for integration and handover.
-        </p>
+        <p class="eyebrow">Our flagship product · Sentinel-2 super-resolution</p>
+        <h1 id="product-title">Meet HyperSR.<br><span>More detail from Sentinel-2.</span></h1>
+        <p class="lead">Satellite super-resolution by Hyperalis Labs. Turn Sentinel-2 scenes and quarterly mosaics into georeferenced imagery, ready for your geospatial workflow.</p>
         <div class="hero-actions">
-          <a class="btn" href="./contact.html#book-a-meeting">Discuss a project</a>
-          <a class="btn ghost" href="#workstreams">Explore our work</a>
+          <a class="btn" href="https://hypersr.com/demo/">Explore the live demo</a>
+          <a class="btn ghost" href="https://hypersr.com/pricing">View pricing</a>
         </div>
-        <div class="badge-row">
-          <div class="badge">Multisensor data pipelines</div>
-          <div class="badge">Generative geospatial models</div>
-          <div class="badge">Reproducible training and delivery</div>
-        </div>
+        <p class="action-note">Compare real scenes in your browser. No sign-up needed.</p>
       </div>
-      <div class="hero-visual">
-        <div class="visual-card">
-          <div class="visual-grid">
-            <div class="tile">
-              <img src="./images/data-fusion.png" alt="Aligned multimodal Earth observation inputs" />
-              <span>Aligned multimodal inputs</span>
+      <figure class="product-preview">
+        <div class="preview-heading">
+          <span class="product-wordmark">Hyper<span>SR</span></span>
+          <span class="preview-tag">4× reconstruction</span>
+        </div>
+        <a class="comparison-link" href="https://hypersr.com/demo/" aria-label="Explore the interactive HyperSR imagery comparison">
+          <div class="comparison-grid">
+            <div class="comparison-panel">
+              <div class="comparison-label">Sentinel-2 <span>10 m input</span></div>
+              <img src="./images/hypersr-sentinel2.webp" alt="Sentinel-2 image of fields and roads in Flevoland, Netherlands" width="250" height="250" fetchpriority="high" />
             </div>
-            <div class="tile">
-              <img src="./images/synthetic_data.png" alt="Cross-modal generation workflow" />
-              <span>Cross-modal generation</span>
-            </div>
-            <div class="tile">
-              <img src="./images/precision-agriculture.png" alt="Canopy and forest structure modeling from optical imagery" />
-              <span>Canopy structure sampling</span>
-            </div>
-            <div class="tile">
-              <img src="./images/validate-img.png" alt="Validation and export workflow for geospatial AI" />
-              <span>Validation and export</span>
+            <div class="comparison-panel">
+              <div class="comparison-label">HyperSR <span>2.5 m grid</span></div>
+              <img src="./images/hypersr-4x.webp" alt="HyperSR reconstruction of the same fields and roads on a 2.5 metre grid" width="250" height="250" fetchpriority="high" />
             </div>
           </div>
-        </div>
-      </div>
+          <span class="preview-link">Open the interactive comparison</span>
+        </a>
+        <figcaption>Flevoland, Netherlands · 625 m crop · May 2024.<br>Contains modified Copernicus Sentinel data (2024).</figcaption>
+      </figure>
     </section>
 
-    <section id="workstreams" class="section">
-      <h2>What we build</h2>
-      <p>The work spans geospatial data engineering, model development, and the tools needed to reproduce, deploy, and maintain the result.</p>
-      <div class="grid-3">
-        <div class="card">
-          <h3>Multimodal EO generation</h3>
-          <p>We develop pipelines that combine aligned optical, radar, terrain, and land-cover data, including workflows that reconstruct or generate missing modalities.</p>
-        </div>
-        <div class="card">
-          <h3>Generative geospatial models</h3>
-          <p>We build conditional models for canopy and related structure rasters. Repeated sampling and uncertainty analysis show where the data supports more than one plausible output.</p>
-        </div>
-        <div class="card">
-          <h3>Research-to-production engineering</h3>
-          <p>We package data loaders, configuration, training, checkpoints, validation, and inference or export tools into workflows that another engineering team can maintain.</p>
-        </div>
+    <section class="product-details" aria-label="HyperSR capabilities">
+      <div>
+        <h2>More than RGB</h2>
+        <p>Ten-band Sentinel-2 scenes, including red-edge and SWIR, plus RGB-NIR quarterly mosaics.</p>
       </div>
+      <div>
+        <h2>Built for your workflow</h2>
+        <p>Use the web app, Python, QGIS or REST API. Download georeferenced GeoTIFFs with source and model provenance.</p>
+      </div>
+      <div>
+        <h2>Start with your area</h2>
+        <p>Choose an area and review the quote before processing. <a class="text-link" href="https://hypersr.com/access">See how to get started</a>.</p>
+      </div>
+      <p class="product-note">Super-resolution reconstructs detail. A finer output grid does not mean native observational resolution. <a class="text-link" href="https://hypersr.com/benchmarks">Methods and benchmarks</a></p>
     </section>
 
-    <section id="delivery" class="section">
-      <div class="split">
+    <section id="workstreams" class="section" aria-labelledby="services-title">
+      <div class="section-heading">
         <div>
-          <h2>How the work is delivered</h2>
-          <p>Each project starts by defining the sensor inputs, target output, spatial alignment rules, and evaluation plan. That shared specification keeps model work focused on the operational goal.</p>
-          <div class="list">
-            <div class="list-item">
-              <div class="icon">1</div>
-              <div>
-                <strong>Data definition and spatial QA</strong>
-                <span>Agree on data sources, output specifications, tiling, no-data behavior, coordinate systems, and spatially sound training and validation splits.</span>
-              </div>
-            </div>
-            <div class="list-item">
-              <div class="icon">2</div>
-              <div>
-                <strong>Model build and validation</strong>
-                <span>Train suitable model families, compare relevant baselines, and inspect failure modes on representative geospatial cases.</span>
-              </div>
-            </div>
-            <div class="list-item">
-              <div class="icon">3</div>
-              <div>
-                <strong>Export, integration, and handover</strong>
-                <span>Package inference or sampling, document input and output contracts, and provide a workflow your team can rerun without relying on ad hoc notebooks.</span>
-              </div>
-            </div>
-          </div>
+          <p class="eyebrow">Custom AI &amp; engineering</p>
+          <h2 id="services-title">Your data. Your next capability.</h2>
         </div>
-        <div>
-          <div class="visual-card">
-            <div class="metric">
-              <div class="value">Input stack</div>
-              <div class="label">Optical imagery, radar, terrain products, and categorical geospatial context selected for the use case.</div>
-            </div>
-            <div class="metric">
-              <div class="value">Output types</div>
-              <div class="label">Reconstructed modalities, structure rasters, and uncertainty-aware samples that make ambiguity visible.</div>
-            </div>
-            <div class="metric">
-              <div class="value">Operational controls</div>
-              <div class="label">Versioned configuration, model checkpoints, validation logs, and export paths designed for review, reruns, and handover.</div>
-            </div>
-          </div>
-        </div>
+        <p>Alongside HyperSR, Hyperalis Labs turns Earth observation research into software your team can use, reproduce and maintain.</p>
       </div>
-    </section>
-
-    <section id="engagements" class="section">
-      <h2>Ways to work with us</h2>
-      <p>Engagements range from a short feasibility study to the handover of an operational workflow.</p>
       <div class="grid-3">
-        <div class="card">
-          <h3>Feasibility study</h3>
-          <p>Assess the available data, establish a baseline, and test the central technical assumption before committing to a larger build.</p>
-        </div>
-        <div class="card">
-          <h3>Focused pilot</h3>
-          <p>Implement and validate a scoped workflow on representative data, with clear success criteria and documented limitations.</p>
-        </div>
-        <div class="card">
-          <h3>Production handover</h3>
-          <p>Harden the pipeline, connect it to the intended environment, and transfer the code, configuration, and operating knowledge to your team.</p>
-        </div>
+        <article class="card">
+          <h3>Geospatial data pipelines</h3>
+          <p>Bring optical imagery, radar, terrain and map data into a consistent, spatially aligned foundation for training and inference.</p>
+        </article>
+        <article class="card">
+          <h3>Models for your use case</h3>
+          <p>Develop and adapt generative models for missing modalities, canopy structure and other geospatial outputs, with validation on representative data.</p>
+        </article>
+        <article class="card">
+          <h3>Software ready for handover</h3>
+          <p>Take a research prototype through inference, export and integration, with versioned configuration and documentation your team can work with.</p>
+        </article>
       </div>
     </section>
 
-    <section id="cta" class="cta">
-      <h3>Have an Earth observation problem to solve?</h3>
-      <p>Book a meeting to discuss the goal, available data, operating constraints, and a sensible first step.</p>
-      <a class="btn" href="./contact.html#book-a-meeting">Book a meeting</a>
+    <section id="delivery" class="section delivery" aria-labelledby="delivery-title">
+      <div>
+        <p class="eyebrow">From first test to delivery</p>
+        <h2 id="delivery-title">A clear path to a working solution.</h2>
+        <p>Start with a feasibility study, develop a focused pilot, or bring us in to prepare an existing pipeline for production.</p>
+      </div>
+      <ol class="delivery-steps">
+        <li><h3>Define the goal</h3><p>Agree on inputs, target outputs and what success looks like.</p></li>
+        <li><h3>Build and validate</h3><p>Test against useful baselines and document where the approach works.</p></li>
+        <li><h3>Integrate and hand over</h3><p>Deliver the code, configuration and knowledge needed to run it.</p></li>
+      </ol>
+    </section>
+
+    <section id="cta" class="cta" aria-labelledby="contact-title">
+      <h2 id="contact-title">Let’s put your imagery to work.</h2>
+      <p>Talk to us about using HyperSR in your workflow or building a custom Earth observation solution.</p>
+      <a class="btn" href="./contact.html#book-a-meeting">Discuss your use case</a>
     </section>
   </main>
 
@@ -190,13 +156,15 @@
     <div class="footer-grid">
       <div class="footer-brand">
         <div class="wordmark">
-          <img src="./images/hyperalis_labs_workmark_full_cropped.png" alt="Hyperalis Labs wordmark" />
+          <img src="./images/hyperalis_labs_workmark_full_cropped.png" alt="Hyperalis Labs" loading="lazy" />
         </div>
       </div>
       <div>
         <h4>Company</h4>
         <div class="list footer-links">
           <a href="./index.html">Home</a>
+          <a href="https://hypersr.com/demo/">HyperSR demo</a>
+          <a href="./index.html#workstreams">Services</a>
           <a href="./contact.html">Contact</a>
         </div>
       </div>

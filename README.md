@@ -1,58 +1,46 @@
-<p align="left">
-  <img src="images/hyperalis_labs_workmark_full_cropped.png" height="90">
-</p>
+# Hyperalis Labs website
 
-# Hyperalis Labs   
-Accelerating Applied AI for Earth Observation  
-https://hyperalis.com
+The static website for [Hyperalis Labs](https://hyperalis.com), featuring
+[HyperSR](https://hypersr.com/demo/) and our custom Earth observation AI services.
 
-## Executive Summary
-Hyperalis Labs enables organizations to adopt **the newest state-of-the-art AI for Earth observation** by taking cutting-edge published research and implementing it in a robust, reproducible and trustworthy way. Our mission is to bridge the gap between scientific innovation and real operational value: we identify the strongest recent methods, implement them faithfully, adapt them to client data and workflows, and ensure they perform reliably in production environments.
+## Local preview
 
-## Background and Motivation
-AI for Earth observation evolves at a pace that most organizations cannot match. New models, architectures and training strategies appear continuously in the research community, yet implementing them requires deep expertise in remote sensing, ML engineering and modern open-source ecosystems.
+No build step or dependencies are required. From the repository root:
 
-Hyperalis was founded by applied scientists who work directly at this research frontier. Our team has led large-scale scientific projects, developed open-source tools widely used by international institutions and deployed production-grade EO AI systems. We combine academic rigor with engineering discipline to deliver solutions that are scientifically credible, reproducible and operationally robust.
+```sh
+python3 -m http.server 8765 --bind 127.0.0.1
+```
 
-To support model development, Hyperalis maintains dedicated GPU infrastructure for training, fine-tuning and large-scale experimentation. Clients benefit from advanced compute capabilities without needing to manage these systems themselves.
+Open <http://127.0.0.1:8765>.
 
-## Value Proposition
-Hyperalis gives organizations a direct path to **modern, research-derived EO AI capabilities**, including:
+## Structure
 
-- Implementation of the latest peer-reviewed and preprint SOTA models for multispectral, SAR and hyperspectral data.
-- Fine-tuning and domain adaptation of advanced architectures for super-resolution, segmentation, detection, change analysis and more.
-- Construction of reproducible, trustworthy and transparent workflows aligned with current research methodology.
-- Conversion of scientific prototypes into operational data products, analysis pipelines and decision-support tools.
-- Access to our in-house GPU systems for experimentation and custom model development.
+- `index.html`: HyperSR product introduction, demo and pricing links, services and contact.
+- `contact.html`: Email and the consent-based HubSpot booking calendar.
+- `legal.html`: Legal and privacy information.
+- `css/site.css`: Shared responsive styles.
+- `js/site.js`: Progressive enhancement for mobile navigation.
+- `js/contact.js`: Calendar consent and loading.
+- `images/`: Locally served brand and product assets.
+- `CNAME`: Existing custom domain, `hyperalis.com`.
 
-## Services
-Hyperalis offers structured consultancy solutions focused on turning research into operational impact.
+Keep shared navigation and footer links consistent across the three HTML pages.
+The site uses relative asset paths and can be served directly by the existing
+static hosting setup.
 
-### 1. Research Implementation and System Design
-Identifying high-impact published methods and designing end-to-end EO AI workflows for ingestion, preprocessing, inference and product generation.
+## HyperSR imagery
 
-### 2. Model Development, Fine-Tuning and Adaptation
-Customizing and extending modern AI models to match client sensors, domains and operational constraints.
+The homepage comparison uses the same central 250 × 250 pixel crop from two
+2,000 × 2,000 pixel images, saved as lossless WebP. The crop covers 625 × 625 m
+in Flevoland, Netherlands, from the 14 May 2024 Sentinel-2 scene. Both images
+retain the product demo's shared colour stretch; no sharpening or colour
+adjustments are applied.
 
-### 3. Workflow and Platform Integration
-Embedding advanced AI pipelines into cloud platforms, existing geospatial systems or custom applications.
+Source images:
 
-### 4. Open-Source Enablement
-Leveraging and extending open-source ecosystems to reduce cost, ensure transparency and accelerate innovation.
+- [Sentinel-2 input](https://hypersr.com/imagery/global-s2/flevoland-fields/rgb-observed-af03e842645f.webp)
+- [HyperSR 4× reconstruction](https://hypersr.com/imagery/global-s2/flevoland-fields/rgb-output-5de0e7d3cb5e.webp)
 
-### 5. Training, Knowledge Transfer and Technical Guidance
-Supporting internal teams, scientific publications and long-term maintenance of deployed workflows.
-
-## Impact
-Hyperalis ensures that organizations can use **the newest research, implemented correctly and reproducibly**, rather than outdated or simplified models. Clients gain:
-
-- Faster access to cutting-edge capability without needing internal research teams.
-- Higher accuracy and operational value from fine-tuned, domain-adapted models.
-- Workflows that are transparent, reproducible and aligned with scientific best practices.
-- A reliable path from published research to real-world commercial impact.
-
-## Vision
-Hyperalis aims to be the leading implementer of **newly published state-of-the-art AI for Earth observation**.  
-Our vision is to empower organizations by taking the strongest scientific advances and turning them into trustworthy, high-performance operational workflows that create measurable value.
-
-We monitor the research frontier continuously, select the most relevant advances and deliver implementations that are faithful, reproducible and tailored to client needs.
+Contains modified Copernicus Sentinel data (2024). The HyperSR output is an AI
+reconstruction on a 2.5 m grid, not a native 2.5 m observation. Product details
+and current pricing live on [hypersr.com](https://hypersr.com/).

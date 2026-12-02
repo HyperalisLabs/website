@@ -6,6 +6,8 @@
     return;
   }
 
+  nav.dataset.enhanced = 'true';
+
   const closeNav = () => {
     nav.classList.remove('open');
     toggle.setAttribute('aria-expanded', 'false');
@@ -19,4 +21,19 @@
   nav.querySelectorAll('nav a').forEach((link) => {
     link.addEventListener('click', closeNav);
   });
+
+  document.addEventListener('keydown', (event) => {
+    if (event.key === 'Escape' && nav.classList.contains('open')) {
+      closeNav();
+      toggle.focus();
+    }
+  });
+
+  document.addEventListener('click', (event) => {
+    if (!nav.contains(event.target)) {
+      closeNav();
+    }
+  });
+
+  window.matchMedia('(max-width: 960px)').addEventListener('change', closeNav);
 })();
